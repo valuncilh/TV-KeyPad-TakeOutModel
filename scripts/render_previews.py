@@ -35,14 +35,14 @@ for n,o,col in M['refs_local']:
     items.append((n,shift(o,(0,0,12)),col))
 for i,(n,o,col) in enumerate(local[3:]): items.append((n,shift(o,(P['key_x0']+i*P['pitch'],P['key_y'],P['cap_z']+43)),col))
 render(ex,items,(1,-1.7,1.8)); ex.set_title('03  •  Корпус, оценочная PCB и крышка',loc='left',fontsize=12,fontweight='bold')
-fig.text(.04,.955,'TV KEYPAD  /  R8',fontsize=23,fontweight='bold',color='#252c34'); fig.text(.04,.918,'Три детали корпуса  •  два настенных винта  •  удерживаемые клавиши',fontsize=11,color='#536171')
+fig.text(.04,.955,'TV KEYPAD  /  R9',fontsize=23,fontweight='bold',color='#252c34'); fig.text(.04,.918,'Три детали корпуса  •  два настенных винта  •  удерживаемые клавиши',fontsize=11,color='#536171')
 fig.text(.04,.022,'Предварительная геометрия; PCB и посадка штока не измерены. Не является фотографией готового изделия.',fontsize=9,color='#536171')
 fig.savefig(root/'docs'/'preview.png',dpi=150,bbox_inches='tight',facecolor=fig.get_facecolor())
 
 fig2, axes=plt.subplots(1,3,figsize=(13,4.6),facecolor='#f4f5f7')
 for ax2, view2, title2 in zip(axes,[(1,-1.25,1.3),(-1,0,0),(0,-.3,1)],['Изометрия','Вид сбоку','Вид сверху']):
     render(ax2,[parts[0]],view2); ax2.set_title(title2,fontsize=12,fontweight='bold')
-fig2.suptitle('R8 / Прямой трубчатый вынос',fontsize=20,fontweight='bold',color='#252c34')
+fig2.suptitle('R9 / Прямой трубчатый вынос',fontsize=20,fontweight='bold',color='#252c34')
 fig2.text(.5,.04,'Одна деталь • два винта к стене • два винта к корпусу',ha='center',fontsize=10,color='#536171')
 fig2.tight_layout(rect=(0,.08,1,.90)); fig2.savefig(root/'docs'/'wall_mount.png',dpi=150,facecolor=fig2.get_facecolor())
 
@@ -54,8 +54,8 @@ section=[]
 for n,o,col in [local[1],local[2]]+M['refs_local']+[('Keycap section',shift(local[3][1],(x,P['key_y'],P['cap_z'])),local[3][2])]:
     q=o.intersect(slab)
     if q.Volume()>1e-5: section.append((n,q,col))
-render(ax3,section,(1,0,0)); ax3.set_title('R8 / CAD-разрез через первую клавишу',fontsize=16,fontweight='bold')
-fig3.text(.5,.055,'Плата и шток условные. Посадка кейкапа не подтверждена.',ha='center',fontsize=10,color='#536171')
+render(ax3,section,(1,0,0)); ax3.set_title('R9 / CAD-разрез через первую клавишу',fontsize=16,fontweight='bold')
+fig3.text(.5,.055,'MX-посадка: расчётная модель. Просвет в переключателе и PCB требуют примерки.',ha='center',fontsize=10,color='#536171')
 fig3.tight_layout(rect=(0,.10,1,.93)); fig3.savefig(root/'docs'/'cross_section.png',dpi=150,facecolor=fig3.get_facecolor())
 
 fig4, axes4=plt.subplots(1,2,figsize=(12,5.2),facecolor='#f4f5f7')
@@ -70,6 +70,6 @@ render(axes4[0],sec,(-1,0,0)); axes4[0].set_title('01 / Разрез по оси
 import math
 r=math.radians(P['angle']); move=(0,-24*math.sin(r),24*math.cos(r))
 render(axes4[1],[parts[0],('Housing',shift(parts[1][1],move),parts[1][2])],(1,-1.6,2.2)); axes4[1].set_title('02 / Потайные отверстия в дне корпуса',fontsize=13,fontweight='bold')
-fig4.suptitle('R8 / Прямое сопряжение трубы с корпусом',fontsize=19,fontweight='bold',color='#252c34')
+fig4.suptitle('R9 / Прямое сопряжение трубы с корпусом',fontsize=19,fontweight='bold',color='#252c34')
 fig4.text(.5,.035,'Без отдельной площадки; винты устанавливаются изнутри пустого корпуса.',ha='center',fontsize=10,color='#536171')
 fig4.tight_layout(rect=(0,.07,1,.90)); fig4.savefig(root/'docs'/'mount_section.png',dpi=150,facecolor=fig4.get_facecolor())

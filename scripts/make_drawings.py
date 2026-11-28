@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Nominal R8 vector drawings; geometry projected with OCCT HLR. Dimensions in mm.
+"""Nominal R9 vector drawings; geometry projected with OCCT HLR. Dimensions in mm.
 Regenerate only after reviewing dimension layout for changed parameters."""
 import sys, math, json, html, subprocess
 from pathlib import Path
@@ -28,7 +28,7 @@ class Sheet:
   self.id=id;self.title=title;self.scale=scale;self.material=material;self.sheet_no=sheet_no;self.sheets=sheets;self.base=[];self.geom=[];self.notes=[];self.views=[];self.target=self.base
   self.rect(20,5,395,287,.5)
   self.footer()
-  self.text(25,12,'R8 — размеры в мм',3)
+  self.text(25,12,'R9 — размеры в мм',3)
  def line(self,x,y,x2,y2,w=.25,dash=None):
   self.target.append(f'<path d="M{x:.4f},{y:.4f} L{x2:.4f},{y2:.4f}" stroke="black" stroke-width="{w}" fill="none"'+(f' stroke-dasharray="{dash}"' if dash else '')+'/>')
  def rect(self,x,y,w,h,sw=.25):self.target.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="black" stroke-width="{sw}"/>')
@@ -41,7 +41,7 @@ class Sheet:
   # Informal reference sheet, deliberately no ESKD title block or signatures.
   self.line(20,267,415,267,.5)
   self.text(25,278,self.title.replace('|',' — '),5)
-  self.text(25,286,'Номинальная геометрия R8. Справочный чертёж.',3.5)
+  self.text(25,286,'Номинальная геометрия R9. Справочный чертёж.',3.5)
   if self.material!='—':self.text(250,286,'Материал (рек.): '+self.material,3.5,'middle')
   self.text(410,278,self.id,5,'end')
   self.text(410,286,f'Масштаб {self.scale}   А3   Лист {self.sheet_no}/{self.sheets}',3.5,'end')
@@ -165,7 +165,7 @@ s.text(96,39,'Разрез через первую клавишу',3.5,'middle')
 # Points on cut edges (same coordinate system as model).
 for local,q,txt in [((22.3,22.5,30.5),(340,32),'Клавиша'),((22.3,1.3,20),(348,80),'Крышка'),((22.3,1.3,8),(348,110),'Корпус'),((22.3,22.5,8.1),(205,110),'Плата (оценка)'),((22.3,22.5,16),(205,55),'Переключатель')]:
  p=sec(M['pos'](*local)); s.lead(p,q,txt,1 if q[0]>p[0] else -1)
-s.note(28,172,['1. Удержание кейкапа обеспечивается наклонными боковыми стенками и окном крышки.','2. Плата 96 × 30 × 1,6 и переключатель показаны условно.','3. Номинальный ход 4; гнездо штока в заготовке не выполнено.','4. Крепёж не изображён. Не изготавливать функциональные кейкапы без измерений.'])
+s.note(28,172,['1. Удержание кейкапа обеспечивается наклонными боковыми стенками и окном крышки.','2. Плата 96 × 30 × 1,6 и переключатель показаны условно.','3. Номинальный ход 4; гнездо MX выполнено, геометрия штока справочная.','4. Просвет направляющей переключателя принят условно; нужна пробная посадка.'])
 files.append(s.save('00_Assembly_section'))
 # mount: wall view and full longitudinal section.
 s=Sheet('TVK.00.001','Настенный вынос','1:1','PETG / ASA*');s.target=s.notes
@@ -210,13 +210,14 @@ s.note(222,110,['4 окна '+num(aw)+' × '+num(al)+', углы R0,6.','Цен�
 s.note(27,216,['1. * Материал предварительный. Крышка препятствует прямому извлечению кейкапов.','2. Проверить свободный ход и монтаж клавиш до установки на стену.'])
 files.append(s.save('03_Cover'))
 # caps
-s=Sheet('TVK.00.004','Клавиши (заготовки)','2:1','PETG*');s.target=s.notes
+s=Sheet('TVK.00.004','Клавиши — вариант MX','2:1','PETG*');s.target=s.notes
 cap=O['Keycap_Right'];f,fb=s.view(cap,(65,78),(0,-1,0),(1,0,0),2,source='part:Keycap_Right',name='Вид спереди');t,tb=s.view(cap,(65,141),(0,0,1),(1,0,0),2,source='part:Keycap_Right',name='Вид сверху');sec,bb=s.view(cap,(310,90),(0,-1,0),(1,0,0),4,section=(1,0),source='part:Keycap_Right',name='А-А (4:1)')
-s.hdim(f((-9,0,0)),f((9,0,0)),89,'18');s.hdim(f((-6.5,0,11)),f((6.5,0,11)),44,'13');s.vdim(f((9,0,0)),f((6.5,0,11)),97,'11');s.vdim(t((0,-9,0)),t((0,9,0)),96,'18');s.vdim(t((6.5,-7,0)),t((6.5,7,0)),35,'14');s.cutline((46,141),(84,141),vertical=False);s.text(310,32,'А-А (4:1)',4,'middle');s.vdim(sec((0,0,11)),sec((0,0,9.2)),361,'1,8');s.hdim(sec((-4.5,0,5.8)),sec((4.5,0,5.8)),103,'⌀9');s.lead(sec((4.5,0,5.8)),(350,117),'5,2 от верха',-1)
+s.hdim(f((-9,0,0)),f((9,0,0)),89,'18');s.hdim(f((-6.5,0,11)),f((6.5,0,11)),44,'13');s.vdim(f((9,0,0)),f((6.5,0,11)),97,'11');s.vdim(t((0,-9,0)),t((0,9,0)),96,'18');s.vdim(t((6.5,-7,0)),t((6.5,7,0)),35,'14');s.cutline((46,141),(84,141),vertical=False);s.text(310,32,'А-А (4:1)',4,'middle');s.hdim(sec((-3.1,0,.4)),sec((3.1,0,.4)),104,'⌀6,2');s.vdim(sec((0,0,.4)),sec((0,0,3.8)),362,'3,4');s.lead(sec((3.1,0,2)),(353,119),'Гнездо MX',-1)
 for i,(n,ru) in enumerate(zip(('Left','Up','Down','Right'),('Влево','Вверх','Вниз','Вправо'))):
  x=55+52*i;s.view(O['Keycap_'+n],(x,194),(0,0,1),(1,0,0),2,source='part:Keycap_'+n,name=ru);s.text(x,217,f'-0{i+1}  {ru}',3.3,'middle')
-s.note(114,55,['Габарит основания 18 × 18.','Верхняя площадка 13 × 14.','Стенка 1; верхняя стенка 1,8.','Глубина гравировки 0,65.','Наружный профиль — линейный скос.'])
-s.note(254,150,['Заготовка без гнезда под шток.','Посадку доработать по измерениям.','* Материал предварительный.','Чертёж не разрешает изготовление','функционального кейкапа без примерки.'])
+s.note(114,55,['Габарит основания 18 × 18.','Верхняя площадка 13 × 14.','Стенка 1; верх до выборок 2,5.','Гравировка 0,5; вогнутость 0,65.','Углы R0,8; скос прямолинейный.'])
+bot,_=s.view(cap,(310,229),(0,0,-1),(1,0,0),2.5,source='part:Keycap_Right',name='Вид снизу (2,5:1)');s.text(310,197,'Вид снизу (2,5:1)',3.5,'middle')
+s.note(254,150,['Крест: размах 4,15; паз 1,27.','Глубина 3,4; вход +0,2 на размер.','Выступ от верха 10,6.','* Материал предварительный.','Нужна пробная посадка на реальный шток.'])
 files.append(s.save('04_Keycaps'))
 writer=PdfWriter()
 for f in files:writer.append(str(OUT/(f['file']+'.pdf')))

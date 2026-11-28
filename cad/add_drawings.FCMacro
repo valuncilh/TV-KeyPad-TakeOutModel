@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Create editable TechDraw views and extent dimensions for the R8 document.
+"""Create editable TechDraw views and extent dimensions for the R9 document.
 PDF/SVG in drawings/ are separately checked nominal drawings.
-Requires installed R8 module and FreeCAD with TechDraw.
+Requires installed R9 module and FreeCAD with TechDraw.
 """
 from pathlib import Path
 import json
@@ -22,7 +22,7 @@ def root_from_macro():
 def create_pages(doc,root):
     root=Path(root); templates=root/'cad/templates'
     if not (templates/'views.json').is_file(): raise RuntimeError('Не найдены шаблоны cad/templates')
-    if not doc or not doc.getObject('GeometryEngine'): raise RuntimeError('Откройте параметрический документ R8')
+    if not doc or not doc.getObject('GeometryEngine'): raise RuntimeError('Откройте параметрический документ R9')
     doc.recompute()
     if not doc.GeometryEngine.Status.startswith('OK'): raise RuntimeError(doc.GeometryEngine.Status)
     apply_labels(doc)

@@ -4,7 +4,7 @@ import os, json
 from PySide import QtWidgets
 from tv_keypad_geometry import build,SPEC
 D=App.ActiveDocument
-if not D or not D.getObject('GeometryEngine'): raise RuntimeError('Open the generated R8 FCStd first')
+if not D or not D.getObject('GeometryEngine'): raise RuntimeError('Open the generated R9 FCStd first')
 D.recompute()
 G=D.GeometryEngine
 if G.Shape.isNull() or not G.Status.startswith('OK'): raise RuntimeError(G.Status)

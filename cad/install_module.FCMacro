@@ -1,4 +1,4 @@
-# For users who already have an R8 FCStd: install local proxies without creating a document.
+# For users who already have an R9 FCStd: install local proxies without creating a document.
 import FreeCAD as App, FreeCADGui as Gui
 import sys, shutil
 from pathlib import Path
@@ -8,7 +8,7 @@ def main():
     if any(d.getObject('GeometryEngine') for d in App.listDocuments().values()): raise RuntimeError('Close keypad documents before updating the module')
     candidate=Path(globals().get('__file__','') or '.').resolve().parent.parent
     if not (candidate/'freecad/TVKeypad/Init.py').is_file():
-        chosen=QtWidgets.QFileDialog.getExistingDirectory(Gui.getMainWindow(),'Select extracted R8 repository root')
+        chosen=QtWidgets.QFileDialog.getExistingDirectory(Gui.getMainWindow(),'Select extracted R9 repository root')
         if not chosen: return
         candidate=Path(chosen)
     source=candidate/'freecad/TVKeypad'; dest=Path(App.getUserAppDataDir())/'Mod/TVKeypad'
@@ -18,5 +18,5 @@ def main():
     dest.mkdir(parents=True,exist_ok=True)
     for f in files: shutil.copy2(source/f,dest/f)
     if str(dest) not in sys.path: sys.path.insert(0,str(dest))
-    App.Console.PrintMessage('TVKeypad module installed. Restart FreeCAD, then open the R8 FCStd.\n')
+    App.Console.PrintMessage('TVKeypad module installed. Restart FreeCAD, then open the R9 FCStd.\n')
 main()

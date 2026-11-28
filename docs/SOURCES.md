@@ -19,3 +19,13 @@ R7: из `scripts/model.py` перенесены численные параме
 
 - [FreeCad-GOST-Templates / RU_GOST_ESKD](https://github.com/xSpVx/FreeCad-GOST-Templates/tree/master/RU_GOST_ESKD) — исходные форматки TechDraw, автор -=SpV=-. Присланные SVG А4 просмотрены; для опционального локального листа используется оригинальный файл, не его имитация. Основной комплект — независимые справочные листы А3 без штампа.
 - [GOSTRUS type A](https://fontlibrary.org/en/font/gostrus-type-a) — чертёжный шрифт, использованный в PDF. Файлы шрифтов не распространяются с проектом.
+
+## R9: источники для посадки MX
+
+- [Outemu RGB Red PG150R11](https://telcontar.net/KBK/SwitchCollection/switch?id=94): линейный переключатель с прозрачным верхом, монтаж в пластине, посадка Cherry MX. Это вероятное семейство, а не однозначная идентификация экземпляра.
+- [Cherry MX Series, чертёж, стр. 2](https://www.farnell.com/datasheets/1792245.pdf): ширина 15,6 мм, высота корпуса 11,6 мм, выступ штока 3,6 мм, габаритная высота над PCB 15,2 мм, номинальный ход 4 мм.
+- [Deskthority, Keycap mount](https://deskthority.net/wiki/Keycap_mount): номинал гнезда 4,1 +0,05 мм, ширина пазов 1,17 ±0,02 мм по чертежу Cherry. Для печати выбраны пробные варианты, а не заводской допуск.
+- [Outemu Red, RTINGS](https://www.rtings.com/keyboard-switch/reviews/outemu/red): независимый тест подтверждает 3-pin и MX-style, измеренный ход 3,9 мм.
+- [Outemu Red, Thekapco](https://www.thekapco.com/products/outemu-red-switch): номинальный ход 4 мм и MX stem.
+
+Размеры просвета направляющей, точный профиль мужского креста, геометрия платы, компоненты и клипсы не получены из заводского чертежа. Скругления и вогнутость кейкапа — новое проектное решение по визуальному референсу, не обмер оригинала.

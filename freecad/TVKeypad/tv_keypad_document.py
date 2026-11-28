@@ -15,6 +15,14 @@ def key(name): return 'p_'+name
 def ordered(m):
     return [entry for _,k in GROUPS for entry in m[k]]
 
+DESCRIPTIONS_RU.update({
+ 'stem_arm':'Ширина мужского креста (оценка)', 'switch_well_d':'Необходимый просвет вокруг гнезда, диаметр (гипотеза)',
+ 'switch_well_depth':'Необходимая глубина просвета (гипотеза)', 'cap_dish':'Глубина цилиндрической вогнутости',
+ 'cap_round':'Радиус углов кейкапа', 'socket_entry':'Расширение входа крестового гнезда',
+ 'switch_w':'Ширина фланца MX (справочно)', 'switch_h':'Высота корпуса MX над PCB (справочно)',
+ 'stem_h':'Выступ штока MX над корпусом (справочно)', 'cap_boss_reach':'Глубина выступа от верха: согласовать с высотой штока и гнезда',
+})
+
 class BuildProxy:
     """A single dependency node computes all B-reps once per parameter edit."""
     def __init__(self,obj):
@@ -33,7 +41,7 @@ class BuildProxy:
             m=build({n:getattr(obj,key(n)) for n,_,_ in SPEC},'freecad')
             obj.Shape=Part.makeCompound([o for _,o,_ in ordered(m)])
             obj.KeyDepth=m['key_depth']; obj.StemGapEstimate=m['stem_gap']; obj.ArmVolume=m['wall_volume']
-            obj.Report=[f'{len(m["checks"])} sampled checks passed; PCB and stem not measured.',f'Estimated cap boss/stem gap at rest: {m["stem_gap"]:.3f} mm; interface not verified.','Default caps are blanks; do not print as final functional parts.']
+            obj.Report=[f'{len(m["checks"])} sampled checks passed; PCB and stem not measured.',f'Estimated socket ceiling/stem tip gap: {m["stem_gap"]:.3f} mm; interface not verified.','MX socket is a candidate; print a fit test before using. Guide clearance is assumed.']
             obj.Status='OK — nominal geometry only'
         except Exception as exc:
             obj.Shape=Part.Shape()
@@ -64,7 +72,7 @@ class OutputProxy:
     def __setstate__(self,state): pass
 
 def create_document():
-    doc=App.newDocument('TV_Keypad_R8')
+    doc=App.newDocument('TV_Keypad_R9')
     sheet=doc.addObject('Spreadsheet::Sheet','Parameters')
     sheet.Label='Parameters — edit column B (mm / deg)'
     for c,t in zip('ABC',('Параметр','Значение','Описание / источник')): sheet.set(c+'1',t)

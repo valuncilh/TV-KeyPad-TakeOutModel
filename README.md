@@ -13,7 +13,20 @@
 | Настенный вынос | [STL](models/STL/01_WallMount.stl) | [STEP](models/STEP/01_WallMount.step) |
 | Корпус | [STL](models/STL/02_Housing.stl) | [STEP](models/STEP/02_Housing.step) |
 | Защитная крышка | [STL](models/STL/03_Cover.stl) | [STEP](models/STEP/03_Cover.step) |
-| Клавиши (заготовки) | [←](models/STL/Keycap_Left.stl) · [↑](models/STL/Keycap_Up.stl) · [↓](models/STL/Keycap_Down.stl) · [→](models/STL/Keycap_Right.stl) | [STEP](models/STEP/) |
+
+## Клавиши и совместимость
+
+Кейкапы имеют вогнутую рабочую поверхность, скруглённые углы, гравировку стрелок и крестовое посадочное гнездо типа MX.
+
+Для подбора посадки с учётом точности 3D-печати предусмотрены три пробные модели:
+
+| Ширина паза | STL |
+|---|---|
+| 1,17 мм | [Скачать](models/fit-tests/Keycap_Right_slot_117.stl) |
+| 1,27 мм | [Скачать](models/fit-tests/Keycap_Right_slot_127.stl) |
+| 1,37 мм | [Скачать](models/fit-tests/Keycap_Right_slot_137.stl) |
+
+Посадка рассчитана на предполагаемые переключатели Outemu Red с креплением типа MX. Перед печатью полного комплекта рекомендуется проверить совместимость на одной пробной клавише.
 
 ## Скачать
 

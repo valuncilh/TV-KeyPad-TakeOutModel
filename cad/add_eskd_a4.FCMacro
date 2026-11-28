@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 def main():
     doc=App.ActiveDocument
     if not doc or not doc.getObject('MechanicalParts'):
-        raise RuntimeError('Откройте параметрический документ R8.')
+        raise RuntimeError('Откройте параметрический документ R9.')
     objlist=[o for o in Gui.Selection.getSelection() if o in doc.MechanicalParts.Group]
     if len(objlist)!=1: raise RuntimeError('Выделите одну деталь в группе «Детали для изготовления».')
     obj=objlist[0]

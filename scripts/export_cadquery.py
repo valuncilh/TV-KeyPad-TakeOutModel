@@ -8,7 +8,7 @@ from tv_keypad_geometry import build, DEFAULTS
 from relabel_step import relabel
 
 def validate(m):
-    return {'parameters':m['params'],'key_surface_depth_mm':m['key_depth'], 'normal':m['normal'], 'wall_mount_volume_mm3':m['wall_volume'], 'tube_end_gross_area_mm2':m['contact_area'], 'tube_axis_length_mm':m['tube_length'], 'estimated_stem_gap_mm':m['stem_gap'], 'checks':[{'name':n,'intersection_mm3':v} for n,v in m['checks']]}
+    return {'parameters':m['params'],'key_surface_depth_mm':m['key_depth'], 'normal':m['normal'], 'wall_mount_volume_mm3':m['wall_volume'], 'tube_end_gross_area_mm2':m['contact_area'], 'tube_axis_length_mm':m['tube_length'], 'estimated_socket_ceiling_gap_mm':m['stem_gap'],'switch_guide_is_assumed':True, 'checks':[{'name':n,'intersection_mm3':v} for n,v in m['checks']]}
 
 def main():
     import cadquery as cq, trimesh
@@ -32,5 +32,5 @@ def main():
             path=root/'STEP'/f'{filename}.step'
             ass.save(str(path)); relabel(path)
         (root/'validation.json').write_text(json.dumps(result,indent=2)+'\n')
-    print(f"PASS: {len(m['checks'])} geometric checks; stem gap {m['stem_gap']:.3f} mm (estimate, interface unverified)")
+    print(f"PASS: {len(m['checks'])} geometric checks; socket ceiling gap {m['stem_gap']:.3f} mm (estimate, interface unverified)")
 if __name__=='__main__': main()

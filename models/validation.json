@@ -32,10 +32,13 @@
     "key_x0": 22.3,
     "pitch": 21.1,
     "key_y": 22.5,
-    "switch_w": 14.0,
-    "switch_h": 9.0,
+    "switch_w": 15.6,
+    "switch_h": 11.6,
     "stem_w": 4.0,
-    "stem_h": 4.0,
+    "stem_h": 3.6,
+    "stem_arm": 1.1,
+    "switch_well_d": 6.8,
+    "switch_well_depth": 4.2,
     "usb_x": 32.6,
     "usb_w": 15.0,
     "usb_z": 3.5,
@@ -53,15 +56,18 @@
     "key_clearance": 0.5,
     "hole_radius": 0.6,
     "travel": 4.0,
-    "socket_mode": 0.0,
+    "socket_mode": 1.0,
     "socket_span": 4.15,
-    "socket_width": 1.25,
-    "socket_depth": 3.0,
-    "cap_boss_d": 9.0,
-    "cap_boss_reach": 5.2,
+    "socket_width": 1.27,
+    "socket_depth": 3.4,
+    "cap_boss_d": 6.2,
+    "cap_boss_reach": 10.6,
     "cap_wall": 1.0,
-    "cap_top_skin": 1.8,
-    "arrow_depth": 0.65,
+    "cap_top_skin": 2.5,
+    "arrow_depth": 0.5,
+    "cap_dish": 0.65,
+    "cap_round": 0.8,
+    "socket_entry": 0.2,
     "cover_edge": 4.5,
     "cover_boss": 6.2,
     "cover_pilot": 2.5,
@@ -100,7 +106,8 @@
   "wall_mount_volume_mm3": 52775.11663117746,
   "tube_end_gross_area_mm2": 872.97916089268,
   "tube_axis_length_mm": 102.2782779080752,
-  "estimated_stem_gap_mm": 4.199999999999999,
+  "estimated_socket_ceiling_gap_mm": -3.552713678800501e-15,
+  "switch_guide_is_assumed": true,
   "checks": [
     {
       "name": "WallMount / Housing",
@@ -295,6 +302,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Left travel -0.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Left travel -0.5 / Housing",
       "intersection_mm3": 0.0
     },
@@ -320,6 +335,14 @@
     },
     {
       "name": "Left travel -0.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -351,6 +374,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Left travel -1.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Left travel -1.5 / Housing",
       "intersection_mm3": 0.0
     },
@@ -376,6 +407,14 @@
     },
     {
       "name": "Left travel -1.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -407,6 +446,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Left travel -2.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Left travel -2.5 / Housing",
       "intersection_mm3": 0.0
     },
@@ -432,6 +479,14 @@
     },
     {
       "name": "Left travel -2.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -463,6 +518,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Left travel -3.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Left travel -3.5 / Housing",
       "intersection_mm3": 0.0
     },
@@ -488,6 +551,14 @@
     },
     {
       "name": "Left travel -3.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -519,8 +590,16 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Left travel -4.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Left pull blocked (expected >0)",
-      "intersection_mm3": 28.492465586897087
+      "intersection_mm3": 27.668394618896478
     },
     {
       "name": "Up travel -0.0 / Housing",
@@ -548,6 +627,14 @@
     },
     {
       "name": "Up travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -579,6 +666,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Up travel -0.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Up travel -1.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -604,6 +699,14 @@
     },
     {
       "name": "Up travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -635,6 +738,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Up travel -1.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Up travel -2.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -660,6 +771,14 @@
     },
     {
       "name": "Up travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -691,6 +810,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Up travel -2.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Up travel -3.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -716,6 +843,14 @@
     },
     {
       "name": "Up travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -747,6 +882,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Up travel -3.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Up travel -4.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -775,8 +918,16 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Up travel -4.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Up pull blocked (expected >0)",
-      "intersection_mm3": 28.492465586896966
+      "intersection_mm3": 27.668394656252406
     },
     {
       "name": "Down travel -0.0 / Housing",
@@ -804,6 +955,14 @@
     },
     {
       "name": "Down travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -835,6 +994,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Down travel -0.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Down travel -1.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -860,6 +1027,14 @@
     },
     {
       "name": "Down travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -891,6 +1066,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Down travel -1.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Down travel -2.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -916,6 +1099,14 @@
     },
     {
       "name": "Down travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -947,6 +1138,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Down travel -2.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Down travel -3.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -972,6 +1171,14 @@
     },
     {
       "name": "Down travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -1003,6 +1210,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Down travel -3.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Down travel -4.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -1031,8 +1246,16 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Down travel -4.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Down pull blocked (expected >0)",
-      "intersection_mm3": 28.492465586897108
+      "intersection_mm3": 27.668394538706547
     },
     {
       "name": "Right travel -0.0 / Housing",
@@ -1060,6 +1283,14 @@
     },
     {
       "name": "Right travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -1091,6 +1322,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Right travel -0.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Right travel -1.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -1116,6 +1355,14 @@
     },
     {
       "name": "Right travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -1147,6 +1394,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Right travel -1.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Right travel -2.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -1172,6 +1427,14 @@
     },
     {
       "name": "Right travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -1203,6 +1466,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Right travel -2.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Right travel -3.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -1228,6 +1499,14 @@
     },
     {
       "name": "Right travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / guide envelope",
       "intersection_mm3": 0.0
     },
     {
@@ -1259,6 +1538,14 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Right travel -3.5 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Right travel -4.0 / Housing",
       "intersection_mm3": 0.0
     },
@@ -1287,8 +1574,16 @@
       "intersection_mm3": 0.0
     },
     {
+      "name": "Right travel -4.0 / coupled cross",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / guide envelope",
+      "intersection_mm3": 0.0
+    },
+    {
       "name": "Right pull blocked (expected >0)",
-      "intersection_mm3": 28.49246558689667
+      "intersection_mm3": 27.668394471895354
     }
   ],
   "meshes": {
@@ -1310,22 +1605,22 @@
     "Keycap_Left": {
       "watertight": true,
       "components": 1,
-      "volume_mm3": 1100.2267517967443
+      "volume_mm3": 1124.2297505573279
     },
     "Keycap_Up": {
       "watertight": true,
       "components": 1,
-      "volume_mm3": 1100.2267508669115
+      "volume_mm3": 1124.608416906967
     },
     "Keycap_Down": {
       "watertight": true,
       "components": 1,
-      "volume_mm3": 1100.2267517967443
+      "volume_mm3": 1124.6084156149661
     },
     "Keycap_Right": {
       "watertight": true,
       "components": 1,
-      "volume_mm3": 1100.2267508669122
+      "volume_mm3": 1124.229749571746
     }
   }
 }
