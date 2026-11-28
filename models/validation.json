@@ -1,0 +1,1331 @@
+{
+  "parameters": {
+    "L": 108.0,
+    "W": 45.0,
+    "angle": 25.0,
+    "tv_depth": 100.0,
+    "extra": 15.0,
+    "wall": 2.6,
+    "floor": 3.0,
+    "corner": 3.0,
+    "body_h": 13.5,
+    "lip_height": 4.5,
+    "roof_t": 1.5,
+    "pcb_l": 96.0,
+    "pcb_w": 30.0,
+    "pcb_t": 1.6,
+    "pcb_x": 6.0,
+    "pcb_y": 7.5,
+    "pcb_z": 6.5,
+    "pcb_under": 3.5,
+    "pcb_hole": 2.2,
+    "pcb_pilot": 1.7,
+    "pcb_post": 5.0,
+    "p1x": 9.15,
+    "p1y": 9.67,
+    "p2x": 9.15,
+    "p2y": 34.82,
+    "p3x": 98.5,
+    "p3y": 10.1,
+    "p4x": 98.5,
+    "p4y": 35.1,
+    "key_x0": 22.3,
+    "pitch": 21.1,
+    "key_y": 22.5,
+    "switch_w": 14.0,
+    "switch_h": 9.0,
+    "stem_w": 4.0,
+    "stem_h": 4.0,
+    "usb_x": 32.6,
+    "usb_w": 15.0,
+    "usb_z": 3.5,
+    "usb_h": 7.5,
+    "usb_conn_w": 9.0,
+    "usb_conn_h": 3.2,
+    "usb_conn_len": 6.5,
+    "usb_conn_top": 6.7,
+    "cap_rest_pcb": 13.0,
+    "cap_h": 11.0,
+    "cap_base_w": 18.0,
+    "cap_base_l": 18.0,
+    "cap_top_w": 13.0,
+    "cap_top_l": 14.0,
+    "key_clearance": 0.5,
+    "hole_radius": 0.6,
+    "travel": 4.0,
+    "socket_mode": 0.0,
+    "socket_span": 4.15,
+    "socket_width": 1.25,
+    "socket_depth": 3.0,
+    "cap_boss_d": 9.0,
+    "cap_boss_reach": 5.2,
+    "cap_wall": 1.0,
+    "cap_top_skin": 1.8,
+    "arrow_depth": 0.65,
+    "cover_edge": 4.5,
+    "cover_boss": 6.2,
+    "cover_pilot": 2.5,
+    "cover_clear": 3.3,
+    "cover_head": 6.2,
+    "cover_head_depth": 1.0,
+    "mount_spacing": 17.0,
+    "mount_pilot": 2.5,
+    "mount_clear": 3.3,
+    "mount_depth": 6.0,
+    "mount_head": 6.3,
+    "mount_head_depth": 1.7,
+    "wall_t": 6.0,
+    "wall_h": 48.0,
+    "wall_width": 76.0,
+    "wall_inset": 9.0,
+    "wall_screw": 5.2,
+    "wall_head": 10.5,
+    "wall_head_depth": 2.5,
+    "tube_root_d": 36.0,
+    "tube_tip_d": 28.0,
+    "tube_wall": 3.5,
+    "tube_rise": 20.0,
+    "tube_end_t": 8.0,
+    "cap_z": 19.5,
+    "roof_under": 24.0,
+    "opening_w": 16.954545454545453,
+    "opening_l": 17.363636363636363
+  },
+  "key_surface_depth_mm": 115.0,
+  "normal": [
+    0,
+    -0.42261826174069944,
+    0.9063077870366499
+  ],
+  "wall_mount_volume_mm3": 52775.11663117746,
+  "tube_end_gross_area_mm2": 872.97916089268,
+  "tube_axis_length_mm": 102.2782779080752,
+  "estimated_stem_gap_mm": 4.199999999999999,
+  "checks": [
+    {
+      "name": "WallMount / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WallMount / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WallMount / Left",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WallMount / Up",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WallMount / Down",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WallMount / Right",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Housing / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Housing / Left",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Housing / Up",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Housing / Down",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Housing / Right",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Cover / Left",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Cover / Up",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Cover / Down",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Cover / Right",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left / Up",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left / Down",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left / Right",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up / Down",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up / Right",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down / Right",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PCB_ESTIMATE / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PCB_ESTIMATE / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "USB_ESTIMATE / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "USB_ESTIMATE / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_1 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_1 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_2 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_2 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_3 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_3 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_4 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Switch_4 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_1 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_1 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_2 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_2 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_3 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_3 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_4 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Stem_4 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -0.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -1.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -2.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -3.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left travel -4.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Left pull blocked (expected >0)",
+      "intersection_mm3": 28.492465586897087
+    },
+    {
+      "name": "Up travel -0.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -0.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -1.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -2.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -3.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up travel -4.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Up pull blocked (expected >0)",
+      "intersection_mm3": 28.492465586896966
+    },
+    {
+      "name": "Down travel -0.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -0.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -1.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -2.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -3.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down travel -4.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Down pull blocked (expected >0)",
+      "intersection_mm3": 28.492465586897108
+    },
+    {
+      "name": "Right travel -0.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -0.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -1.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -2.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -3.5 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / Housing",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / 3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right travel -4.0 / 4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Right pull blocked (expected >0)",
+      "intersection_mm3": 28.49246558689667
+    }
+  ],
+  "meshes": {
+    "01_WallMount": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 52701.60093668441
+    },
+    "02_Housing": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 23226.11644756244
+    },
+    "03_Cover": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 13935.717194665538
+    },
+    "Keycap_Left": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 1100.2267517967443
+    },
+    "Keycap_Up": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 1100.2267508669115
+    },
+    "Keycap_Down": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 1100.2267517967443
+    },
+    "Keycap_Right": {
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 1100.2267508669122
+    }
+  }
+}

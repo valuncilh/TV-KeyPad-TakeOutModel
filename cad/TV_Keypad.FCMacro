@@ -1,0 +1,49 @@
+# -*- coding: utf-8 -*-
+# Install/update the small local FreeCAD module, then create a parameter-linked document.
+import FreeCAD as App, FreeCADGui as Gui
+import os, sys, shutil
+from pathlib import Path
+from PySide import QtWidgets
+
+def main():
+    root=None
+    filename=globals().get('__file__','')
+    if filename:
+        candidate=Path(filename).resolve().parent.parent
+        if (candidate/'freecad/TVKeypad/tv_keypad_geometry.py').is_file(): root=candidate
+    if root is None:
+        chosen=QtWidgets.QFileDialog.getExistingDirectory(Gui.getMainWindow(),'Select extracted TV_Keypad_R8 project directory')
+        if not chosen: return
+        root=Path(chosen)
+    source=root/'freecad/TVKeypad'
+    files=('Init.py','tv_keypad_document.py','tv_keypad_geometry.py','tv_keypad_labels.py')
+    if not all((source/f).is_file() for f in files): raise RuntimeError('Select project root, not cad/ or models/')
+    if any(d.getObject('GeometryEngine') for d in App.listDocuments().values()):
+        raise RuntimeError('Close current keypad document before creating another. Edit its Parameters to change geometry.')
+    dest=Path(App.getUserAppDataDir())/'Mod/TVKeypad'
+    answer=QtWidgets.QMessageBox.question(Gui.getMainWindow(),'Install TVKeypad module',f'Copy four project Python files to:\n{dest}\nExisting files with these names will be replaced. No network access. Continue?')
+    if answer!=QtWidgets.QMessageBox.Yes: return
+    dest.mkdir(parents=True,exist_ok=True)
+    for f in files: shutil.copy2(source/f,dest/f)
+    if str(dest) not in sys.path: sys.path.insert(0,str(dest))
+    # Reload only when no keypad document is open (prevents mixing proxy revisions).
+    import importlib
+    import tv_keypad_geometry, tv_keypad_document
+    importlib.reload(tv_keypad_geometry); importlib.reload(tv_keypad_document)
+    doc=tv_keypad_document.create_document()
+    # Offer TechDraw sheets in the same document. No geometry modifications.
+    if QtWidgets.QMessageBox.question(Gui.getMainWindow(),'Чертежи TechDraw','Добавить 6 редактируемых листов TechDraw в документ?')==QtWidgets.QMessageBox.Yes:
+        try:
+            import runpy
+            td=runpy.run_path(str(root/'cad/add_drawings.FCMacro'),init_globals={'TVK_LIBRARY_ONLY':True})
+            td['create_pages'](doc,root)
+        except Exception as exc:
+            App.Console.PrintError('TechDraw: '+str(exc)+'\n')
+            QtWidgets.QMessageBox.warning(Gui.getMainWindow(),'TechDraw','Не все листы удалось создать. Сборка сохранена; готовые PDF находятся в drawings/. Подробности — в Report view.')
+    Gui.activeDocument().activeView().viewAxonometric(); Gui.activeDocument().activeView().fitAll()
+    path,_=QtWidgets.QFileDialog.getSaveFileName(Gui.getMainWindow(),'Save editable FreeCAD document',str(root/'cad/TV_Keypad.FCStd'),'FreeCAD document (*.FCStd)')
+    if path:
+        if not path.lower().endswith('.fcstd'): path+='.FCStd'
+        doc.saveAs(path)
+    App.Console.PrintMessage('R8: edit Parameters column B and recompute. Module must remain installed.\n')
+main()
