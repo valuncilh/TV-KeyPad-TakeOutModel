@@ -7,7 +7,6 @@
 | 3D-печать | [ZIP со всеми STL](models/print-stl.zip) · [отдельные детали](models/STL/) |
 | Просмотр корпуса | [STEP](models/STEP/00_Exterior.step) |
 | Сборка с электроникой | [STEP](models/STEP/00_Assembly.step) |
-| Чертежи | [PDF — 6 листов](drawings/TVK_Drawings.pdf) · [отдельные листы](drawings/) |
 | Редактирование | [FreeCAD — инструкция](docs/EDIT.md) |
 
 Для редактирования скачайте весь репозиторий: **Code → Download ZIP**.
