@@ -1,14 +1,10 @@
 # TV-KeyPad-TakeOutModel
 
-## Скачать
+## Общий вид конструкции
 
-| Назначение | Файл |
-|---|---|
-| 3D-печать | [ZIP со всеми STL](models/print-stl.zip) · [отдельные детали](models/STL/) |
-| Просмотр корпуса | [STEP](models/STEP/00_Exterior.step) |
-| Сборка с электроникой | [STEP](models/STEP/00_Assembly.step) |
-
-Для редактирования скачайте весь репозиторий: **Code → Download ZIP**.
+| Вид спереди | Вид сбоку |
+| :---: | :---: |
+| ![Вид спереди](docs/photos/assembly-front.png) | ![Вид сбоку](docs/photos/assembly-side.png) |
 
 ## Конструкция
 
@@ -18,6 +14,16 @@
 | Корпус | [STL](models/STL/02_Housing.stl) | [STEP](models/STEP/02_Housing.step) |
 | Защитная крышка | [STL](models/STL/03_Cover.stl) | [STEP](models/STEP/03_Cover.step) |
 | Клавиши (заготовки) | [←](models/STL/Keycap_Left.stl) · [↑](models/STL/Keycap_Up.stl) · [↓](models/STL/Keycap_Down.stl) · [→](models/STL/Keycap_Right.stl) | [STEP](models/STEP/) |
+
+## Скачать
+
+| Назначение | Файл |
+|---|---|
+| 3D-печать | [ZIP со всеми STL](models/print-stl.zip) · [отдельные детали](models/STL/) |
+| Просмотр корпуса | [STEP](models/STEP/00_Exterior.step) |
+| Сборка с электроникой | [STEP](models/STEP/00_Assembly.step) |
+
+Для редактирования скачайте весь репозиторий: **Code → Download ZIP**.
 
 ## Как открыть и изменить
 
