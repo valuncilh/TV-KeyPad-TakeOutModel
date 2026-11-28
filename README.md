@@ -21,12 +21,6 @@
 | Защитная крышка | [STL](models/STL/03_Cover.stl) | [STEP](models/STEP/03_Cover.step) |
 | Клавиши (заготовки) | [←](models/STL/Keycap_Left.stl) · [↑](models/STL/Keycap_Up.stl) · [↓](models/STL/Keycap_Down.stl) · [→](models/STL/Keycap_Right.stl) | [STEP](models/STEP/) |
 
-| Вынос | Разрез крепления |
-|---|---|
-| ![Вынос](docs/wall_mount.png) | ![Разрез](docs/mount_section.png) |
-
-Корпус — 108 × 45 мм; наклон — 25° от горизонтали; вынос до центра поверхности клавиш — 115 мм. Труба Ø36/28 мм, стенка 3,5 мм. Два отверстия Ø5,2 мм с шагом 58 мм. Шаг клавиш — 21,1 мм. Предполагаемая PCB — 96 × 30 × 1,6 мм.
-
 ## Как открыть и изменить
 
 1. Для просмотра откройте STEP в FreeCAD.
