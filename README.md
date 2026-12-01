@@ -8,11 +8,13 @@
 
 ## Конструкция
 
-                  | Деталь | STL | STEP |
-                  |---|---|---|
-                  | Настенный вынос | [STL](models/STL/01_WallMount.stl) | [STEP](models/STEP/01_WallMount.step) |
-                  | Корпус | [STL](models/STL/02_Housing.stl) | [STEP](models/STEP/02_Housing.step) |
-                  | Защитная крышка | [STL](models/STL/03_Cover.stl) | [STEP](models/STEP/03_Cover.step) |
+<div style="text-align: center;">
+| Деталь | STL | STEP |
+|---|---|---|
+| Настенный вынос | [STL](models/STL/01_WallMount.stl) | [STEP](models/STEP/01_WallMount.step) |
+| Корпус | [STL](models/STL/02_Housing.stl) | [STEP](models/STEP/02_Housing.step) |
+| Защитная крышка | [STL](models/STL/03_Cover.stl) | [STEP](models/STEP/03_Cover.step) |
+</div>
 
 ## Клавиши и совместимость
 
