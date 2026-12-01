@@ -1,9 +1,0 @@
-# -*- coding: utf-8 -*-
-# For an existing R9 document, without changing geometry.
-import FreeCAD as App
-from tv_keypad_labels import apply_labels
-d=App.ActiveDocument
-if not d or not d.getObject('GeometryEngine'): raise RuntimeError('Откройте документ R9')
-apply_labels(d)
-d.recompute()
-App.Console.PrintMessage('Названия обновлены. Сохраните документ.\n')
