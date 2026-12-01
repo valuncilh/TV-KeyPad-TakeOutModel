@@ -1,6 +1,0 @@
-cadquery>=2.5,<3
-trimesh>=4,<5
-matplotlib>=3.8,<4
-numpy>=1.26,<3
-cairosvg>=2.7,<3
-pypdf>=5,<7
