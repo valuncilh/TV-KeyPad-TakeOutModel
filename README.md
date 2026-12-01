@@ -22,7 +22,6 @@
 | Деталь | STL для печати | STEP | FreeCAD |
 |---|---|---|---|
 | Корпус | [STL](models/housing/02_Housing.stl) | [STEP](models/housing/02_Housing.step) | [FCStd — корпус и крышка](models/housing/Housing_and_cover.FCStd) |
-| Защитная крышка | [STL](models/housing/03_Cover.stl) | [STEP](models/housing/03_Cover.step) | [FCStd — корпус и крышка](models/housing/Housing_and_cover.FCStd) |
 | Настенный вынос | [STL](models/wall_mount/01_WallMount.stl) | [STEP](models/wall_mount/01_WallMount.step) | [FCStd](models/wall_mount/WallMount.FCStd) |
 | Клавиши, паз 1,37 мм | [←](models/keycaps/slot_1.37/Keycap_Left.stl) · [↑](models/keycaps/slot_1.37/Keycap_Up.stl) · [↓](models/keycaps/slot_1.37/Keycap_Down.stl) · [→](models/keycaps/slot_1.37/Keycap_Right.stl) | [STEP](models/keycaps/slot_1.37/Keycaps.step) | [FCStd](models/keycaps/slot_1.37/Keycaps.FCStd) |
 
