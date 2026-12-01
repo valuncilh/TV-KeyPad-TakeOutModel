@@ -8,7 +8,7 @@
 
 ## Конструкция
 
-<div style="text-align: center;">
+<div style="text-align: left;">
 | Деталь | STL | STEP |
 |---|---|---|
 | Настенный вынос | [STL](models/STL/01_WallMount.stl) | [STEP](models/STEP/01_WallMount.step) |
